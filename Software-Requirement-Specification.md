@@ -6,7 +6,7 @@ This document defines the functional and non-functional requirements for **RosAp
 
 ## 1.2 Scope
 
-**RosApp **is a desktop-based POS (point of sale) system. The system aims to help users, typically cashiers manage inventory and sales by providing intuitive interface and automation features.
+**RosApp** is a desktop-based POS (point of sale) system. The system aims to help users, typically cashiers manage inventory and sales by providing intuitive interface and automation features.
 
 ## 1.3 Definitions, Acronyms, and Abbreviations
 
