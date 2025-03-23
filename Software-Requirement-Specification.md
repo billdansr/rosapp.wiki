@@ -84,6 +84,10 @@ The system interacts with a user and a database and is designed to simplify and 
 5. The system generates the report.
 6. The user can export the report in XLSX, PDF, or CSV.
 
+## 3.2 User Interface Requirements
+
+- The app must follow **Material Design Guidelines (Android)**.
+
 ---
 
 # 4. Non-Functional Requirements
