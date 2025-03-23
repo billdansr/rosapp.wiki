@@ -60,7 +60,7 @@ The system interacts with a user and a database and is designed to simplify and 
 
 ### **3.1.2 Use Case 2: Transaction Management**
 
-**Actors**: User  
+**Actors**: User
 **Description**: User record transaction and calculate total price and change based on customer cash.  
 **Preconditions**: Cart is empty.  
 **Flow**:  
@@ -73,7 +73,7 @@ The system interacts with a user and a database and is designed to simplify and 
 
 ### **3.1.3 Use Case 3: Sales Report**
 
-**Actors**: User  
+**Actors**: User
 **Description**: User exports sales report in an XLSX, PDF, or CSV format.  
 **Preconditions**: Sales data has been recorded.  
 **Flow**:  
