@@ -50,39 +50,39 @@ The system interacts with a user and a database and is designed to simplify and 
 
 ### **3.1.1 Use Case 1: Inventory Management**
 
-**Actors**: User
-**Description**: User inputs data about a product including product name, price, initial quantity, and optional image.  
-**Preconditions**: The product data hasn't existed before entry.  
-**Flow**:  
-1. The user inputs product data.
-2. The system saves the product to a database.
-3. The user can edit or delete the product.
+- **Actors**: User
+- **Description**: User inputs data about a product including product name, price, initial quantity, and optional image.  
+- **Preconditions**: The product data hasn't existed before entry.  
+- **Flow**:  
+    1. The user inputs product data.
+    2. The system saves the product to a database.
+    3. The user can edit or delete the product.
 
 ### **3.1.2 Use Case 2: Transaction Management**
 
-**Actors**: User
-**Description**: User record transaction and calculate total price and change based on customer cash.  
-**Preconditions**: Cart is empty.  
-**Flow**:  
-1. User scans product barcode or enter product code manually or enter a discrete sale.  
-2. The system calculates total price.  
-3. The user enters the amount of cash customer give.
-4. The system calculated the change.
-5. The system generated the receipt.
-6. The user can print the receipt.  
+- **Actors**: User
+- **Description**: User record transaction and calculate total price and change based on customer cash.  
+- **Preconditions**: Cart is empty.  
+- **Flow**:  
+    1. User scans product barcode or enter product code manually or enter a discrete sale.  
+    2. The system calculates total price.  
+    3. The user enters the amount of cash customer give.
+    4. The system calculated the change.
+    5. The system generated the receipt.
+    6. The user can print the receipt.  
 
 ### **3.1.3 Use Case 3: Sales Report**
 
-**Actors**: User
-**Description**: User exports sales report in an XLSX, PDF, or CSV format.  
-**Preconditions**: Sales data has been recorded.  
-**Flow**:  
-1. The system prompts report parameters (date range, product category).
-2. The user selects report parameters.
-3. The system retrieves relevant data from the database.
-4. The system calculates sales metrics (total sales, average transaction value, gross profit).
-5. The system generates the report.
-6. The user can export the report in XLSX, PDF, or CSV.
+- **Actors**: User
+- **Description**: User exports sales report in an XLSX, PDF, or CSV format.  
+- **Preconditions**: Sales data has been recorded.  
+- **Flow**:  
+    1. The system prompts report parameters (date range, product category).
+    2. The user selects report parameters.
+    3. The system retrieves relevant data from the database.
+    4. The system calculates sales metrics (total sales, average transaction value, gross profit).
+    5. The system generates the report.
+    6. The user can export the report in XLSX, PDF, or CSV.
 
 ## 3.2 User Interface Requirements
 
