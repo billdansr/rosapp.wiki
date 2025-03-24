@@ -26,7 +26,7 @@ This document describes the architectural and detailed design of **_RosApp_**. I
 
 | **Term** | **Definition** |
 |----------|----------------|
-| **SDD** | Software Design Documentation |
+| **SDD** | Software Design Descriptions |
 
 ---
 
