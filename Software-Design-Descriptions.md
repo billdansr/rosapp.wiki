@@ -14,7 +14,7 @@ This document describes the architectural and detailed design of **_RosApp_**. I
 ## 1.2 Scope
 
 - The system is a **_desktop app_**.
-- It includes **_inventory management, transaction management, and sales report_**.
+- It includes **_inventory management, transaction management (POS system), and sales report_**.
 - Developed using **_Flutter and SQLite_**.
 
 ## 1.3 References
@@ -44,7 +44,7 @@ WebApp -> Database : Fetches Data
 
 ## 2.2 Assumptions and Constraints
 
-- The system must support Windows, Linux, or Android.
+- The system must support Windows. Possibly be extended to other platforms in the future.
 
 # 3. Design Considerations
 
@@ -65,14 +65,14 @@ WebApp -> Database : Fetches Data
 
 ## 4.1 System Architecture
 
-- The system follows the Clean Architecture.
+- The system follows the Layered Architecture.
 
 # 5. Detailed Design
 
 ## 5.1 Module 1: Inventory Management
 
 - Purpose: User can create, update, delete products.
-- Input: Product name, price, quantity, image.
+- Input: Product name, price, quantity.
 - Process: Store products in SQLite database.
 - Output: Product code, status.
 
@@ -94,11 +94,7 @@ WebApp -> Database : Fetches Data
 
 ## 6.1 UI Flow Diagram
 
-`@startuml
-User -> (Login Page)
-User -> (Dashboard)
-User -> (Create Task)
-@enduml`
+(Insert UI flow diagram or link to Figma/Adobe XD designs)
 
 ## 6.2 Wireframes
 
@@ -108,15 +104,47 @@ User -> (Create Task)
 
 ## 7.1 Database Schema
 
-`CREATE TABLE users (
-  id INT PRIMARY KEY AUTO_INCREMENT,
-  email VARCHAR(255) UNIQUE NOT NULL,
-  password_hash VARCHAR(255) NOT NULL
+`CREATE TABLE products (
+    "id" INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
+    "name" TEXT NOT NULL,
+    "description" TEXT,
+    "unit_price" REAL NOT NULL,
+    "quantity" INTEGER NOT NULL,
+    "sku" TEXT UNIQUE NOT NULL,
+    "updated_at" TEXT 
+);`
+
+`CREATE TABLE categories (
+    "id" INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
+    "name" TEXT NOT NULL UNIQUE
+);`
+
+`CREATE TABLE product_categories (
+    "product_id" INTEGER NOT NULL,
+    INTEGER NOT NULL,
+    PRIMARY KEY ("product_id", "category_id"),
+    FOREIGN KEY ("product_id") REFERENCES products("id") ON DELETE CASCADE,
+    FOREIGN KEY ("category_id") REFERENCES categories("id") ON DELETE CASCADE
+);`
+
+`CREATE TABLE transactions (
+    "id" INTEGER PRIMARY KEY AUTOINCREMENT,
+    "date" TEXT NOT NULL,
+    "total_price" REAL NOT NULL
+);`
+
+`CREATE TABLE "transaction_items" (
+    "id" INTEGER PRIMARY KEY AUTOINCREMENT,
+    "transaction_id" INTEGER NOT NULL,
+    "product_id" INTEGER NOT NULL,
+    "quantity" INTEGER NOT NULL,
+    "price" REAL NOT NULL,
+    FOREIGN KEY ("transaction_id") REFERENCES transactions("id") ON DELETE CASCADE,
+    FOREIGN KEY ("product_id") REFERENCES products("id") ON DELETE RESTRICT 
 );`
 
 # 8. Security & Performance Considerations
 
-- Rate limiting enabled for API requests.
 - Database indexing for faster queries.
 
 # 9. Appendix
