@@ -109,7 +109,6 @@ The system interacts with a user and a database and is designed to simplify and 
 # 5. Constraints and Assumptions
 
 - The system must be developed using Flutter and SQLite.
-- The development process should follow Kanban methodologies.
 
 ---
 
