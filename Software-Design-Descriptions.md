@@ -118,8 +118,8 @@ class DBHelper {
 
 ### 4.1.2 Models
 
-1. Core Models
-    1. Product Model
+* Core Models
+    * Product Model
 ```dart
 class Product {
     final int? id;
@@ -141,7 +141,7 @@ class Product {
     static Product fromMap(Map<String, dynamic> map)
 }
 ```
-    2. Transaction Model
+    * Transaction Model
 ```dart
 class Transaction {
     final int? id;
@@ -161,7 +161,7 @@ class Transaction {
     static Transaction fromMap(Map<String, dynamic> map)
 }
 ```
-    3. Purchase Model
+    * Purchase Model
 ```dart
 class Purchase {
     final int? id;
@@ -180,7 +180,7 @@ class Purchase {
     static Purchase fromMap(Map<String, dynamic> map)
 }
 ```
-    4. Category Model
+    * Category Model
 ```dart
 class Category {
     final int? id;
@@ -196,8 +196,8 @@ class Category {
     static Category fromMap(Map<String, dynamic> map)
 }
 ```
-2. Support Models
-    1. CartItem Model
+* Support Models
+    * CartItem Model
 ```dart
 class CartItem {
     final Product product;
@@ -206,9 +206,8 @@ class CartItem {
     // Cart operations
     double calculateSubtotal()
     void updateQuantity(int newQuantity)
-}
-```
-    2. TransactionItem Model
+}```
+    * TransactionItem Model 
 ```dart
 class TransactionItem {
     final int? id;
