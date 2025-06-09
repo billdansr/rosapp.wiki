@@ -104,7 +104,7 @@ WebApp -> Database : Fetches Data
 
 ## 7.1 Database Schema
 
-`CREATE TABLE products (
+`CREATE TABLE "products" (
     "id" INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
     "name" TEXT NOT NULL,
     "description" TEXT,
@@ -114,14 +114,14 @@ WebApp -> Database : Fetches Data
     "updated_at" TEXT 
 );`
 
-`CREATE TABLE categories (
+`CREATE TABLE "categories" (
     "id" INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
     "name" TEXT NOT NULL UNIQUE
 );`
 
-`CREATE TABLE product_categories (
+`CREATE TABLE "product_categories" (
     "product_id" INTEGER NOT NULL,
-    INTEGER NOT NULL,
+    "category_id" INTEGER NOT NULL,
     PRIMARY KEY ("product_id", "category_id"),
     FOREIGN KEY ("product_id") REFERENCES products("id") ON DELETE CASCADE,
     FOREIGN KEY ("category_id") REFERENCES categories("id") ON DELETE CASCADE
@@ -141,6 +141,17 @@ WebApp -> Database : Fetches Data
     "price" REAL NOT NULL,
     FOREIGN KEY ("transaction_id") REFERENCES transactions("id") ON DELETE CASCADE,
     FOREIGN KEY ("product_id") REFERENCES products("id") ON DELETE RESTRICT 
+);`
+
+`CREATE TABLE "purchases" (
+    "id" INTEGER PRIMARY KEY AUTOINCREMENT,
+    "product_id" INTEGER NOT NULL,
+    "quantity_purchased" INTEGER NOT NULL,
+    "purchase_price_per_unit" REAL NOT NULL,
+    "total_cost" REAL NOT NULL, 
+    "purchase_date" TEXT NOT NULL,
+    "supplier_name" TEXT,
+    FOREIGN KEY ("product_id") REFERENCES products("id") ON DELETE RESTRICT
 );`
 
 # 8. Security & Performance Considerations
