@@ -1,7 +1,9 @@
-**Project Name:** _RosApp_  
+**Project Name:** RosApp
 **Version:** 1.0.0.1  
-**Author:** _Billdan Satriana Roseandree_  
-**Date:** _2025-03-25_  
+**Author:** Billdan Satriana Roseandree
+**Date:** 2025-03-25
+**Status**: Release
+**Platform**: Windows Desktop  
 
 ---
 
@@ -29,6 +31,7 @@ The system provides point-of-sale functionality, inventory management, and basic
 | **Term** | **Definition** |
 |----------|----------------|
 | **SDD** | Software Design Descriptions |
+| **FFI** | Foreign Function Interface (SQLite ↔ Dart) |  
 
 ---
 
@@ -58,7 +61,14 @@ The system provides point-of-sale functionality, inventory management, and basic
 
 - SQLite vs. MySQL: Chose SQLite for serverless.
 
-## 3.3 Architectural Design
+## 3.3 Design Rationale
+
+| **Decision**       | **Alternatives** | **Chosen Solution** | **Reason**               |  
+|---------------------|------------------|----------------------|---------------------------|  
+| Database            | MySQL, Firebase  | SQLite               | Offline-first requirement |  
+| Frontend Framework  | Electron, Qt     | Flutter              | Cross-platform future-proofing |  
+
+## 3.4 Architectural Design
 
 The system follows the Layered Architecture.
 
