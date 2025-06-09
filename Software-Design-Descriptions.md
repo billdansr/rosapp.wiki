@@ -1,8 +1,13 @@
 **Project Name:** RosApp
-**Version:** 1.0.0.1  
+
+**Version:** 1.0.0.1
+
 **Author:** Billdan Satriana Roseandree
+
 **Date:** 2025-03-25
+
 **Status**: Release
+
 **Platform**: Windows Desktop  
 
 ---
