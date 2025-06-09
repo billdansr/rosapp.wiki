@@ -104,7 +104,8 @@ WebApp -> Database : Fetches Data
 
 ## 7.1 Database Schema
 
-`CREATE TABLE "products" (
+```
+CREATE TABLE "products" (
     "id" INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
     "name" TEXT NOT NULL,
     "description" TEXT,
@@ -112,28 +113,28 @@ WebApp -> Database : Fetches Data
     "quantity" INTEGER NOT NULL,
     "sku" TEXT UNIQUE NOT NULL,
     "updated_at" TEXT 
-);`
+);
 
-`CREATE TABLE "categories" (
+CREATE TABLE "categories" (
     "id" INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
     "name" TEXT NOT NULL UNIQUE
-);`
+);
 
-`CREATE TABLE "product_categories" (
+CREATE TABLE "product_categories" (
     "product_id" INTEGER NOT NULL,
     "category_id" INTEGER NOT NULL,
     PRIMARY KEY ("product_id", "category_id"),
     FOREIGN KEY ("product_id") REFERENCES products("id") ON DELETE CASCADE,
     FOREIGN KEY ("category_id") REFERENCES categories("id") ON DELETE CASCADE
-);`
+);
 
-`CREATE TABLE transactions (
+CREATE TABLE transactions (
     "id" INTEGER PRIMARY KEY AUTOINCREMENT,
     "date" TEXT NOT NULL,
     "total_price" REAL NOT NULL
-);`
+);
 
-`CREATE TABLE "transaction_items" (
+CREATE TABLE "transaction_items" (
     "id" INTEGER PRIMARY KEY AUTOINCREMENT,
     "transaction_id" INTEGER NOT NULL,
     "product_id" INTEGER NOT NULL,
@@ -141,9 +142,9 @@ WebApp -> Database : Fetches Data
     "price" REAL NOT NULL,
     FOREIGN KEY ("transaction_id") REFERENCES transactions("id") ON DELETE CASCADE,
     FOREIGN KEY ("product_id") REFERENCES products("id") ON DELETE RESTRICT 
-);`
+);
 
-`CREATE TABLE "purchases" (
+CREATE TABLE "purchases" (
     "id" INTEGER PRIMARY KEY AUTOINCREMENT,
     "product_id" INTEGER NOT NULL,
     "quantity_purchased" INTEGER NOT NULL,
@@ -152,7 +153,8 @@ WebApp -> Database : Fetches Data
     "purchase_date" TEXT NOT NULL,
     "supplier_name" TEXT,
     FOREIGN KEY ("product_id") REFERENCES products("id") ON DELETE RESTRICT
-);`
+);
+```
 
 # 8. Security & Performance Considerations
 
@@ -162,7 +164,7 @@ WebApp -> Database : Fetches Data
 
 ## 9.1 Additional Diagrams
 
-(Insert ERD, sequence diagrams, etc.)
+![Editor _ Mermaid Chart-2025-06-09-195725](https://github.com/user-attachments/assets/7a7d21f6-2182-4054-860f-484f960f2136)
 
 ## 9.2 Open Issues
 
