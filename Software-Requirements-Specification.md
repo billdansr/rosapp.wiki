@@ -2,7 +2,7 @@
 
 ## 1.1 Purpose
 
-This document defines the functional and non-functional requirements for **RosApp**, a Windows desktop application designed for small retail businesses (warung) in Indonesia. It serves as a reference for stakeholders, developers, and testers. The intended audience includes:
+This document defines the functional and non-functional requirements for **RosApp**, a Windows desktop application designed for small retail businesses (warung) in Indonesia — a store management system with POS (Point of Sale) and inventory features that make it easy for shop owners (warung typically) to manage sales and stock of goods digitally. It serves as a reference for stakeholders, developers, and testers. The intended audience includes:
 
 - Software Developers and Engineers
 - System Architects
