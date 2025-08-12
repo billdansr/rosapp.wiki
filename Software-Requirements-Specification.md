@@ -64,7 +64,7 @@ Each requirement includes a priority and status as per IEEE recommendations.
 | ID | Requirement | Priority | Status |
 |----|-------------|----------|--------|
 | FR1.1 | System shall maintain product catalog with SKU/barcode | High | Implemented |
-| FR1.2 | System shall track stock levels | High | Implemented |
+| FR1.2 | System shall track stock levels | High | Deferred |
 | FR1.3 | System shall support product categorization | Medium | Implemented |
 | FR1.4 | System shall alert on low stock levels | High | Deferred |
 | FR1.5 | System shall record purchase orders | Medium | Implemented |
