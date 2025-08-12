@@ -67,13 +67,12 @@ Each requirement includes a priority and status as per IEEE recommendations.
 | FR1.2 | System shall track stock levels | High | Deferred |
 | FR1.3 | System shall support product categorization | Medium | Implemented |
 | FR1.4 | System shall alert on low stock levels | High | Deferred |
-| FR1.5 | System shall record purchase orders | Medium | Implemented |
 
 ### 3.1.2 Transaction Management (Point of Sale)
 
 | ID | Requirement | Priority | Status |
 |----|-------------|----------|--------|
-| FR2.1 | System shall process sales transactions | High | Implemented |
+| FR2.1 | System shall record sales transactions | High | Implemented |
 | FR2.2 | System shall support barcode scanning | High | Implemented |
 | FR2.3 | System shall calculate change amounts | High | Implemented |
 | FR2.4 | System shall generate receipts | High | Implemented |
